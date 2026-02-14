@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Rimsha ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Segoe UI;
+background:#0b0b0f;
+color:#ffd6e7;
+text-align:center;
+overflow:hidden;
+}
+
+/* stars background */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(white 1px, transparent 1px),
+radial-gradient(white 1px, transparent 1px);
+background-size:40px 40px;
+background-position:0 0,20px 20px;
+opacity:.15;
+}
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+max-width:720px;
+padding:25px;
+}
+
+h1{
+font-size:58px;
+color:#ff4d88;
+text-shadow:0 0 15px #ff4d88;
+}
+
+h2{
+font-weight:normal;
+color:#ffc1d9;
+}
+
+button{
+padding:15px 40px;
+font-size:22px;
+border:none;
+border-radius:40px;
+background:#ff4d88;
+color:white;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 0 20px #ff4d88;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#letter{
+display:none;
+margin-top:25px;
+font-size:20px;
+line-height:1.9;
+background:rgba(255,77,136,0.08);
+padding:25px;
+border-radius:18px;
+border:1px solid rgba(255,77,136,0.4);
+animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:22px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Rimsha ❤️</h1>
+<h2>Happy Valentine’s Day Pagal</h2>
+
+<button onclick="startLove()">Open Your Surprise</button>
+
+<div id="letter">
+<p>
+Rimsha...
+
+Pata nahi tum meri life me kaise aayi,
+lekin jab se aayi ho koi larki bhi set ni krwa rhi😅.
+
+Aur honestly… shuru me to tum meri aunt hi thi 😅  
+Lekin pata hi nahi chala kab woh “aunt” meri favourite person ban gayi.  
+Ab rishta change ho gaya… ab tum sirf meri ho ❤️
+
+Tumhari har baat, tumhara hasna,
+aur woh tumhara sex time “hy Allah g” kehna…
+sab meri favourite cheezein hain.
+
+Yeh 1 saal tum ny mera boht dimag khaya or kharab kiya.
+
+Main perfect nahi hoon…
+lekin tumhein kabhi akela feel nahi hone dunga.
+
+Happy Valentine’s Day ❤️
+
+I Love You
+
+— Tumhara Mottu
+</p>
+</div>
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function startLove(){
+document.getElementById("letter").style.display="block";
+document.getElementById("music").play().catch(()=>{});
+}
+
+setInterval(function(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.style.left=Math.random()*100+"vw";
+heart.innerHTML="❤";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),6000);
+},300);
+</script>
+
+</body>
+</html>
